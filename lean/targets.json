@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-014529-B6E3-PrimeCountingCeilingForPairwiseCoprimeSumsets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d839a813c82b8872fb90f3480d11d5d239f5333a68745984d6a5eb0fcae6db81",
+      "source": {
+        "revision": "7816038b3082dcd592700a78e70a13cfbc686244",
+        "path": "README.md",
+        "sha256": "6b095c070ec2bb8b32b4cfcf0e677faf2f096a6a4b9bb1a59a60e6b5727f8c59",
+        "authors": [
+          "Sungchul Lee"
+        ],
+        "locator": "Section 1.2, Theorem 1.1, equation (2), p. 2. Proof in Section 2, p. 3, using Proposition 2.1.",
+        "prior_credit": "Sungchul Lee gives the bound in Theorem 1.1 by applying Proposition 2.1 to the sumset. Ernst Gabor Straus posed the motivating density question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every pair of positive integer sets $A,B$ whose distinct sum values are pairwise coprime, and every real $x\\ge 1$, prove $S_{A,B}(x)\\le\\pi(x)$.",
+          "title": "The prime-counting upper bound for pairwise coprime sumsets",
+          "value": "This gives a universal upper bound under Straus’s pairwise coprimality condition. Positivity makes each sum at least two, so it has a prime divisor. Distinct sums use distinct prime divisors."
+        },
+        "zh": {
+          "statement": "设 $A,B$ 是正整数集，且 $A+B$ 的不同元素两两互素。证明对每个实数 $x\\ge 1$，都有 $S_{A,B}(x)\\le\\pi(x)$。",
+          "title": "两两互素和集的素数计数上界",
+          "value": "这个上界适用于满足 Straus 两两互素条件的所有和集。正性保证每个和至少为二，因而有素因子。不同的和不能共用素因子。"
+        }
+      }
+    }
+  }
 }
